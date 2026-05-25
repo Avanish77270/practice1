@@ -1,0 +1,62 @@
+.hero{
+background-image:url(images.jfif) ;
+height: 700px;
+
+background-position:bottom ;
+}
+.zero{
+
+font-family: 'Courier New', Courier, monospace;
+font-size: larger;
+font-weight: 900;
+text-align: center;
+text-decoration:dotted;
+text-transform: uppercase;
+color: rgb(255, 255, 255);
+line-height:40px ;
+
+
+<i class="fa-solid fa-eye"></i>
+
+
+
+}
+
+.nero{
+ font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: medium;
+font-weight: 800;
+text-align: right;
+text-decoration: dashed;
+text-transform: capitalize;
+color: beige;
+text-shadow:
+  1px 1px 2px red,
+  0 0 1em blue,
+  0 0 0.2em blue;;
+word-spacing:10px ;
+border:10px ridge red;
+border-style: inset;
+border-width:2rem ;
+border-color:yellow red rgb(235, 25, 123) rgb(0, 255, 170) ;
+border-radius:70% 90% 70% 10%;
+}
+.lero{
+
+ position:relative;
+top: 40px;
+left: 40px;
+}
+
+.pqrs{
+width:100px;
+height:46px;
+background-color:goldenrod;
+font-weight: bolder;
+border: 2px solid;
+}
+
+.one{
+
+  <i class="fa-solid fa-eye"></i>
+}
